@@ -1,0 +1,29 @@
+/***********************************************
+ * San Francisco State University
+ * CSC 317 - Intro to Web Software Development
+ * File Name: tri-bullet.js
+ * Author: Benji Kallen
+ * Student ID: 924068025
+ * GitHub: https://github.com/CSC317-S26/assignment-3-bkallencf.git
+ ***********************************************/
+
+body {
+    width: 50%;
+    margin: 0 auto;
+    background-color: rgb(4, 20, 44);
+}
+
+canvas {
+    border: 1px solid #d3d3d3;
+    background-color: #000000;
+}
+
+#instructions {
+    position: absolute;
+    z-index: -1;
+    top: 2vh;
+    left: 2vw;
+    padding: 2px 16px 2px;
+    color: white;
+    background-color: black;
+}

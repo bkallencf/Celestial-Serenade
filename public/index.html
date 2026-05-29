@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- see: https://www.w3schools.com/graphics/game_components.asp -->
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css" />
+        <!-- Figuring out modules from Stack Overflow: https://stackoverflow.com/questions/950087/how-do-i-include-a-javascript-file-in-another-javascript-file -->
+        <!-- Also from ExploringJS: https://exploringjs.com/es6/ch_modules.html -->
+        <script type="module" src="./scripts/game-area.js"></script>
+        <title>Celestial Serenade</title>
+    </head>
+
+    <body onload="startGame()">
+        <div id="instructions">
+            <h1>How to Play</h1>
+            <h2>Controls</h2>
+            <p>WASD - move</p>
+            <p>Mouse - move (follows cursor)</p>
+            <p>Escape - pause/switch controls</p>
+            <h2>Info</h2>
+            <p>
+                Dodge enemy bullets and rack up points
+                <br>
+                by defeating them. The quicker you are,
+                <br>
+                the more points you'll receive.
+                <br>
+                <br>
+                Pay attention to the red box, that's
+                <br>
+                your actual hitbox. Getting hit gives
+                <br>
+                you the option to restart the level at
+                <br>
+                the cost of losing all your score.
+            </p>
+        </div>
+    </body>
+</html>
